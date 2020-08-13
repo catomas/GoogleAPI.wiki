@@ -1,4 +1,4 @@
-# TUtorial
+# Tutorial
 
 What you want to teach is to create a simple application by consuming a google API
 
